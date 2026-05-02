@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(npx hardhat *)",
+      "Bash(npm create *)",
+      "Bash(node -e \"const d=require\\('fs'\\).readFileSync\\('/dev/stdin','utf8'\\); const j=JSON.parse\\(d\\); console.log\\('ABI entries:', j.abi.length\\); console.log\\('Bytecode length:', j.bytecode.length\\);\")"
+    ]
+  }
+}
